@@ -1,0 +1,23 @@
+{
+  "name": "aee-server",
+  "version": "1.0.0",
+  "description": "AI Execution Engine \u2014 orchestration backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test test/",
+    "test:smoke": "node --test test/smoke.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "nanoid": "^5.0.7"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
